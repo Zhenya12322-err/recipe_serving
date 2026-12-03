@@ -1,4 +1,3 @@
-
 * {
     margin: 0;
     padding: 0;
@@ -11,8 +10,6 @@ body {
     color: black;
 }
 
-/* Шапка */
-
 header {
     text-align: center;
     padding: 25px;
@@ -22,8 +19,6 @@ header {
 header h1 {
     margin-bottom: 8px;
 }
-
-/* Контейнер */
 
 .container {
     max-width: 1400px;
@@ -39,15 +34,11 @@ input[type="radio"] {
     display: none;
 }
 
-/* Основне компонування */
-
 .page-layout {
     display: grid;
     grid-template-columns: minmax(0, 1fr) 220px;
     gap: 25px;
 }
-
-/* Сітка рецептів */
 
 .recipe-grid {
     display: grid;
@@ -55,8 +46,6 @@ input[type="radio"] {
     gap: 18px;
     align-items: stretch;
 }
-
-/* Картки */
 
 .recipe {
     display: flex;
@@ -67,15 +56,11 @@ input[type="radio"] {
     transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
-/* Ефект наведення */
-
 .recipe:hover {
     transform: translateY(-6px) scale(1.02);
     box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
     z-index: 2;
 }
-
-/* Верхня частина картки */
 
 .recipe-top {
     display: flex;
@@ -109,16 +94,12 @@ input[type="radio"] {
     font-weight: bold;
 }
 
-/* Калорії */
-
 .recipe-calories {
     border-top: 1px solid #ccc;
     padding: 14px 12px;
     font-size: 16px;
     min-height: 70px;
 }
-
-/* Бокова панель */
 
 .sidebar {
     border: 1px solid #ccc;
@@ -129,8 +110,6 @@ input[type="radio"] {
 .sidebar h3 {
     margin-bottom: 15px;
 }
-
-/* Макет калорій */
 
 .range-slider {
     position: relative;
@@ -179,8 +158,6 @@ input[type="radio"] {
     font-size: 14px;
 }
 
-/* Фільтри десктопа */
-
 .desktop-filters {
     margin-top: 25px;
 }
@@ -198,8 +175,6 @@ input[type="radio"] {
     font-size: 14px;
 }
 
-/* Фільтрація за видами */
-
 #pie:checked ~ .container .recipe:not(.pie),
 #roll:checked ~ .container .recipe:not(.roll),
 #cheesecake:checked ~ .container .recipe:not(.cheesecake),
@@ -207,8 +182,6 @@ input[type="radio"] {
 #cake:checked ~ .container .recipe:not(.cake) {
     display: none;
 }
-
-/* Виділення вибраного фільтра */
 
 #all:checked ~ .container label[for="all"],
 #pie:checked ~ .container label[for="pie"],
@@ -218,8 +191,6 @@ input[type="radio"] {
 #cake:checked ~ .container label[for="cake"] {
     background: #ddd;
 }
-
-/* Футер */
 
 footer {
     margin-top: 30px;
@@ -233,8 +204,6 @@ footer {
     display: flex;
     justify-content: space-between;
 }
-
-/* ПЛАНШЕТ */
 
 @media (min-width: 730px) and (max-width: 1200px) {
 
@@ -261,8 +230,6 @@ footer {
         gap: 18px;
     }
 
-    /* Фото зверху */
-
     .recipe {
         display: flex;
         flex-direction: column;
@@ -283,8 +250,6 @@ footer {
         object-fit: cover;
     }
 
-    /* Назва під фото */
-
     .recipe-info {
         width: 100%;
         padding: 0;
@@ -299,8 +264,6 @@ footer {
         display: inline;
         font-size: 18px;
     }
-
-    /* Калорії приховані */
 
     .recipe-calories {
         display: none;
@@ -319,8 +282,6 @@ footer {
         line-height: 1.8;
     }
 }
-
-/* МОБІЛЬНІ ПРИСТРОЇ */
 
 @media (min-width: 375px) and (max-width: 729px) {
 
@@ -360,8 +321,6 @@ footer {
         grid-template-columns: 1fr;
         gap: 15px;
     }
-
-    /* На телефоні тільки фотографії */
 
     .recipe-top {
         display: block;
